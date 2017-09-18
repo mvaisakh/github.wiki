@@ -60,4 +60,4 @@ You can check the status of your local repo by typing in:
 
 An output would show up showing all the changed and uncommitted files. (I'm not showing that. Get some experience yourself ffs)
 
-This shows that you've got the files edited and ready to commit.
+This shows that you've got the files edited and ready to commit. Move on to the [Next page](https://github.com/mvaisakh/github/wiki/Well,-The-Ending,-I-guess)
