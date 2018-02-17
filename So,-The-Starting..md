@@ -42,6 +42,8 @@ So, now to the editing part,
 
 Edit the files as necessary using the command `nano` or `gedit`.
 
+### Adding files to commit
+
 **After editing**,
 If you're adding some new files,
 
