@@ -42,6 +42,7 @@ So, now to the editing part,
 
 Edit the files as necessary using the command `nano` or `gedit`.
 
+**After editing**,
 If you're adding some new files,
 
 `git add <filename>`
