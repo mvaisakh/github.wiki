@@ -49,7 +49,7 @@ Eg: `git checkout -b du`
 
 Here `du` is the new branch.
 
-After executing the `git push` command, a line will show up asking the username for github. Type in your username. After your password will be asked (Remember, the password will be masked and won't even show up as "*" in the terminal just as when you install anything using `sudo`.
+After executing the `git push` command, a line will show up asking the username for github. Type in your username. After your password will be asked (Remember, the password will be masked and won't even show up as "*" in the terminal just as when you install anything using `sudo`.)
 
 Voila! Now pushing part will show up. This will take time according to your internet connection speed.
 
