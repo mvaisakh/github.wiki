@@ -26,9 +26,9 @@ Done! You've committed the changes.!
 
 **NOTE**: One thing I would like to say is that when you're committing some change, and that change doesn't belong to you, commit it with authorship. To do this:
 
-`git commit -a --author="username/name <email of author>"`
+`git commit --author="username/name <email of author>"`
 
-Eg: `git commit -a --author="mvaisakh <vaisakhmurali@gmail.com>"`
+Eg: `git commit --author="mvaisakh <vaisakhmurali@gmail.com>"`
 
 Voila! Proceed to pushing.
 
