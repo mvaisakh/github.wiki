@@ -12,6 +12,7 @@ Use: `git commit -a`
 
 The `-a` here refers to all the files that have been changed.
 After executing the command, use an editor would open up in the terminal itself. The first line is meant to be the message that'll show up in the commits page of your repo. I'm not going to show that either.
+**Make sure that you don't use the `-a`if you're committing partial changes**
 If you hit `return`after the message line, this will add the details about your commits.
 
 Well if you're in no need of details of your commits, then you can straightaway add message line by typing in
