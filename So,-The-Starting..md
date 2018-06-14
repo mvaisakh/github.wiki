@@ -1,10 +1,40 @@
 # **LET'S GET STARTED**
 
-## Forking a repo.
-
+## Creating a new repo.
 
 ***
-To get started, since forking is the simplest method possible to work on a tree is to fork it. Well forking is meant to make a copy of a repo and then editing it and resubmitting the committed changes to the major devs (in case of android devs) as _pull requests_.
+This part is easy, if you know what you're doing.
+
+**To create a new repo**: Go to the repository tab in your github.com/<username> page. There'll be something like this;
+![Repository Page](https://yadi.sk/i/6LP_CVQs3XrQLr)
+
+Hit the green colored **NEW** button;
+
+![New button](https://yadi.sk/i/qaBSVvz_3XrQMC)
+
+You will see something like this:
+
+![New_repo Page](https://yadi.sk/i/mUHssWBz3XrQfY)
+
+**For instance** I'll creating a repo named _breadcrusher_.
+
+![breadcrusher](https://yadi.sk/i/lJUhkoUl3XrRLE)
+
+Depending on your need, you can set the repo as **PUBLIC** or **PRIVATE**
+
+**PUBLIC**: Anyone can view your repo if they have the link (This is the best option for all open source developers like android devs)
+
+**PRIVATE**: No one except the given allowed people can view your repo. This is for extreme secrecy of code, if you have any. This requires money or Student Email ID from your college/school (Which is free).
+## Forking a repo.
+
+After creating a repo you'll see something like this:
+
+![repo screen](https://yadi.sk/i/DZAZr9g83XrRqk)
+
+After that, I guess everything is written pretty clearly in the repo page itself. Also follow up on the guide ahead to know more.
+
+***
+Forking is the simplest method possible to work on a tree. Well forking is meant to make a copy of a repo and then editing it and resubmitting the committed changes to the major devs (in case of android devs) as _pull requests_.
 
 To fork a repo use the fork button:
 
