@@ -6,19 +6,19 @@
 This part is easy, if you know what you're doing.
 
 **To create a new repo**: Go to the repository tab in your github.com/<username> page. There'll be something like this;
-![Repository Page](https://ibb.co/eXzJzd)
+![Repository Page](https://image.ibb.co/fJO6kJ/Untitled.png)
 
 Hit the green colored **NEW** button;
 
-![New button](https://ibb.co/jAcACy)
+![New button](https://image.ibb.co/gi0xsy/Markup.png)
 
 You will see something like this:
 
-![New_repo Page](https://ibb.co/nNzqCy)
+![New_repo Page](https://image.ibb.co/hn7ACy/new_repo.png)
 
 **For instance** I'll creating a repo named _breadcrusher_.
 
-![breadcrusher](https://ibb.co/hfntXy)
+![breadcrusher](https://image.ibb.co/f4eqCy/kek.png)
 
 Depending on your need, you can set the repo as **PUBLIC** or **PRIVATE**
 
@@ -28,7 +28,7 @@ Depending on your need, you can set the repo as **PUBLIC** or **PRIVATE**
 
 After creating a repo you'll see something like this:
 
-![repo screen](https://ibb.co/kK4Jzd)
+![repo screen](https://image.ibb.co/kH0mkJ/repo.png)
 
 After that, I guess everything is written pretty clearly in the repo page itself. Also follow up on the guide ahead to know more.
 
